@@ -102,4 +102,4 @@ Image processing system for detecting and analyzing oranges
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&color=FFFFFF&center=true&vCenter=true&width=500&height=50&duration=3000&lines=Thanks+for+visiting!;Let's+build+something+amazing+🚀" />
-</p>jjdh
+</p>
